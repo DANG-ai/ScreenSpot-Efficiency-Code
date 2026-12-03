@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+torchvision==0.21.0
+pillow==12.3.0
+torchaudio==2.6.0
+setuptools==80.9.0
+qwen-vl-utils==0.0.8
+transformers==4.51.3
+numpy==2.2.6
+vllm==0.8.5.post1
+torch==2.6.0
+triton==3.2.0

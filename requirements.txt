@@ -1,0 +1,5 @@
+av
+Pillow
+jinja2
+pyarrow>=14
+huggingface-hub>=0.24
