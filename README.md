@@ -14,7 +14,7 @@ ScreenSpot-Efficiency (SS-E) contains 9,160 GUI grounding tasks from real screen
 
 - **2026-12-21** · Skydive achieved **82.89% accuracy** and **59.37 H-GATE** on SS-E. [View results](#skydive-results)
 - **2026-12-04** · Our paper ranked **#1** on [Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-04).
-- **2026-12-03** · We released the [ScreenSpot-Efficiency dataset](https://huggingface.co/datasets/DDAI-D/ScreenSpot-Efficiency) and [evaluation code](https://github.com/DANG-ai/ScreenSpot-Efficiency-Code).
+- **2026-12-03** · We released the [ScreenSpot-Efficiency benchmark](https://huggingface.co/datasets/DDAI-D/ScreenSpot-Efficiency) and [evaluation code](https://github.com/DANG-ai/ScreenSpot-Efficiency-Code).
 
 ---
 
