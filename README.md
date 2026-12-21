@@ -6,6 +6,10 @@ Evaluation code for **Time to Ground: Can GUI Grounding Match Human Efficiency?*
 
 ScreenSpot-Efficiency (SS-E) contains 9,160 GUI grounding tasks from real screen recordings across 36 scenario types. Each task pairs an instruction with target geometry, timing annotations and an expert completion time. H-GATE scores grounding accuracy and latency against the expert time for each task.
 
+## News
+
+- **2026-12-21** · Skydive achieved **82.89% accuracy** and **59.37 H-GATE** on SS-E after visual review. [View results](#skydive-results)
+
 ![Routine grounding and time-sensitive grounding tasks in ScreenSpot-Efficiency](assets/benchmark-overview.png)
 
 ## Setup
@@ -54,6 +58,31 @@ To use a dedicated OpenAI-compatible service, set `--endpoint` to its API base U
 ### Screenshot benchmarks
 
 For ScreenSpot-v2, ScreenSpot-Pro, OSWorld-G or VisualWebBench, set `--benchmark` on both the server and client to `screenspot-v2`, `screenspot-pro`, `osworld-g` or `visualwebbench`. Pass the corresponding local folder containing `annotations/` and `images/` to the client with `--data-dir`. For human-referenced metrics, supply `human_mean_ms` or `human_mean` in each annotation, or pass `--human-times` with a JSON object mapping sample IDs to expert times in milliseconds.
+
+## Skydive results
+
+### Model comparison
+
+| Model | Acc ↑ | Acc-S ↑ | Mean latency ↓ | Acc@Human ↑ | H-GATE ↑ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Human experts | 99.0% | 100.0% | 2.35 s | — | 66.2 |
+| Qwen3.5-397B-A17B | 42.2% | 50.8% | 1.45 s | 35.9% | 43.0 |
+| UI-Venus-2-9B | 33.3% | 44.7% | 1.15 s | 30.9% | 41.4 |
+| Codex | 53.1% | 94.7% | 23.80 s | — | 22.8 |
+| **Skydive** | **82.89%** | **86.21%** | **2.465 s** | **54.66%** | **59.37** |
+
+### Skydive by task category
+
+| Task category | Acc ↑ | Acc-S ↑ | Mean latency ↓ | Acc@Human ↑ | H-GATE ↑ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Search & Selection | 96.08% | 96.52% | 1.355 s | 76.04% | 69.19 |
+| Editing & Dragging | 84.84% | 84.84% | 2.390 s | 35.01% | 56.88 |
+| Sequential Operations | 10.45% | 10.45% | 3.347 s | 1.36% | 20.70 |
+| Visual Checks | 69.57% | 69.57% | 2.238 s | 34.00% | 49.91 |
+| Event-Driven Interaction | 85.70% | 88.05% | 3.557 s | 68.09% | 61.67 |
+| Collaboration & Competition | 92.20% | 94.87% | 2.412 s | 76.81% | 66.42 |
+| Real-Time Gameplay | 36.78% | 84.83% | 1.652 s | 17.47% | 39.17 |
+| **Overall** | **82.89%** | **86.21%** | **2.465 s** | **54.66%** | **59.37** |
 
 ## Star history
 
