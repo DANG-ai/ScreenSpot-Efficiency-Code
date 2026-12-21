@@ -1,5 +1,7 @@
 # ScreenSpot-Efficiency
 
+[![Hugging Face Daily Papers – #1 Paper of the Day, December 4, 2026](assets/hf-paper-of-the-day.svg)](https://huggingface.co/papers/2611.41659)
+
 Evaluation code for **Time to Ground: Can GUI Grounding Match Human Efficiency?**
 
 [Paper](https://arxiv.org/abs/2611.41659v1) · [Project page](https://dang-ai.github.io/ScreenSpot-Efficiency/) · [Dataset](https://huggingface.co/datasets/DDAI-D/ScreenSpot-Efficiency) · [Leaderboard](https://dang-ai.github.io/ScreenSpot-Efficiency/leaderboard/)
