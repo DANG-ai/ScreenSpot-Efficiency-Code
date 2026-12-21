@@ -1,6 +1,8 @@
-# ScreenSpot-Efficiency
+<h1 align="center">ScreenSpot-Efficiency</h1>
 
-[![Hugging Face Daily Papers – #1 Paper of the Day, December 4, 2026](assets/hf-paper-of-the-day.svg)](https://huggingface.co/papers/2611.41659)
+<p align="center">
+  <a href="https://huggingface.co/papers/2611.41659"><img src="assets/hf-paper-of-the-day.svg" alt="Hugging Face Daily Papers – #1 Paper of the Day, December 4, 2026" width="250" height="55"></a>
+</p>
 
 Evaluation code for **Time to Ground: Can GUI Grounding Match Human Efficiency?**
 
