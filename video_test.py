@@ -240,7 +240,9 @@ def apply_task_format(payload, task, sequential):
 def evaluate_video(sample, agent, request, config):
     task = VideoTask(sample.annotation, sample_id=sample.id)
     family = config["family"]
-    sequential = family in SEQUENTIAL
+    one_point_per_reply = family in SEQUENTIAL
+    # VideoTask normalizes window_point to point. Both finish on a native point.
+    sequential = one_point_per_reply and task.behavior != "point"
     behavior = task.behavior
     if sequential and behavior == "multi_point":
         behavior = "point"
@@ -297,7 +299,7 @@ def evaluate_video(sample, agent, request, config):
             raw = content_text(reply)
         if task.reference:
             parsed = [(x * w / width, y * h / height) for x, y in parsed]
-        if sequential:
+        if one_point_per_reply:
             ok = ok and (not final if no_action else len(parsed) == 1)
         complete_ms = elapsed()
         choice = reply["choices"][0]

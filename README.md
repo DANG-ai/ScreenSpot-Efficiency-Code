@@ -61,7 +61,7 @@ python run_test.py --model qwen35_9B --mode no_think \
 
 The client writes one JSONL record per sample and run, including the sample ID, verdict, latency in milliseconds and request trace. It reports accuracy, spatial accuracy, mean latency, H-GATE and Acc@Human. The default is five sequential runs. Use `--runs 1` for a single pass and choose a fresh output filename for each invocation.
 
-To use a dedicated OpenAI-compatible service, set `--endpoint` to its API base URL and `--served-model-name` to its model ID. Use one active request for latency measurements. The service must preserve any trailing `<FINAL>` marker emitted by the model. MolmoPoint-GUI requires a service that includes `native_parse.points_rel`, `native_parse.parse_ok` and `native_parse.no_action` in each response.
+To use a dedicated OpenAI-compatible service, set `--endpoint` to its API base URL and `--served-model-name` to its model ID. Use one active request for latency measurements. Single-point tasks finish on the first valid native point. For multi-point tasks with one point per reply, the service must preserve the trailing `<FINAL>` marker on the last point. MolmoPoint-GUI requires a service that includes `native_parse.points_rel`, `native_parse.parse_ok` and `native_parse.no_action` in each response.
 
 ### Screenshot benchmarks
 
